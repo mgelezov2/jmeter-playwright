@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jmeterTestPlan version="1.2" properties="5.0" jmeter="5.6.3">
+  <hashTree>
+    <TestPlan guiclass="TestPlanGui" testclass="TestPlan" testname="UI test auto - Playwright into BPM" enabled="true">
+      <elementProp name="TestPlan.user_defined_variables" elementType="Arguments" guiclass="ArgumentsPanel" testclass="Arguments" testname="User Defined Variables" enabled="true">
+        <collectionProp name="Arguments.arguments"/>
+      </elementProp>
+      <boolProp name="TestPlan.functional_mode">false</boolProp>
+      <boolProp name="TestPlan.serialize_threadgroups">false</boolProp>
+    </TestPlan>
+    <hashTree>
+      <ThreadGroup guiclass="ThreadGroupGui" testclass="ThreadGroup" testname="Playwright">
+        <intProp name="ThreadGroup.num_threads">1</intProp>
+        <intProp name="ThreadGroup.ramp_time">1</intProp>
+        <boolProp name="ThreadGroup.same_user_on_next_iteration">true</boolProp>
+        <stringProp name="ThreadGroup.on_sample_error">continue</stringProp>
+        <elementProp name="ThreadGroup.main_controller" elementType="LoopController" guiclass="LoopControlPanel" testclass="LoopController" testname="Loop">
+          <stringProp name="LoopController.loops">5</stringProp>
+          <boolProp name="LoopController.continue_forever">false</boolProp>
+        </elementProp>
+        <stringProp name="phase.identity">c918196f-77d8-4b32-8540-77bf609016d4</stringProp>
+        <stringProp name="phase.analysisKey">tg:c918196f-77d8-4b32-8540-77bf609016d4</stringProp>
+      </ThreadGroup>
+      <hashTree>
+        <com.microsoft.playwright.jmeter.samplers.PlaywrightTestSampler guiclass="com.microsoft.playwright.jmeter.samplers.PlaywrightTestSamplerGUI" testclass="com.microsoft.playwright.jmeter.samplers.PlaywrightTestSampler" testname="Playwright Test Sampler">
+          <stringProp name="Playwright.testDirectory">/home/***/***/ui-test-auto/playwright_test</stringProp>
+          <stringProp name="Playwright.extraOptions"></stringProp>
+          <stringProp name="Playwright.configFile"></stringProp>
+          <intProp name="Playwright.workerCount">1</intProp>
+          <intProp name="Playwright.repeatEach">1</intProp>
+          <intProp name="Playwright.timeout">60000</intProp>
+          <stringProp name="Playwright.grep"></stringProp>
+          <stringProp name="Playwright.grepInvert"></stringProp>
+          <stringProp name="Playwright.project"></stringProp>
+          <boolProp name="Playwright.bpmMetrics">true</boolProp>
+          <stringProp name="Playwright.browser">chromium</stringProp>
+        </com.microsoft.playwright.jmeter.samplers.PlaywrightTestSampler>
+        <hashTree/>
+        <io.github.sagaraggarwal86.jmeter.bpm.core.BpmListener guiclass="io.github.sagaraggarwal86.jmeter.bpm.gui.BpmListenerGui" testclass="io.github.sagaraggarwal86.jmeter.bpm.core.BpmListener" testname="BPM Listener">
+          <stringProp name="bpm.elementId">63b1af9f-e230-4c89-8012-cfbcc3e24a34</stringProp>
+          <stringProp name="bpm.startOffset"></stringProp>
+          <stringProp name="bpm.endOffset"></stringProp>
+          <stringProp name="bpm.transactionNames"></stringProp>
+          <boolProp name="bpm.regex">false</boolProp>
+          <boolProp name="bpm.include">true</boolProp>
+          <stringProp name="bpm.chartInterval">0</stringProp>
+          <stringProp name="bpm.stabilityFilter">All</stringProp>
+          <stringProp name="bpm.improvementFilter">All</stringProp>
+          <stringProp name="bpm.columnVisibility">false,false,false,false,false,false,false,false</stringProp>
+        </io.github.sagaraggarwal86.jmeter.bpm.core.BpmListener>
+        <hashTree/>
+        <JSR223Listener guiclass="TestBeanGUI" testclass="JSR223Listener" testname="BPM probe">
+          <stringProp name="scriptLanguage">groovy</stringProp>
+          <stringProp name="parameters"></stringProp>
+          <stringProp name="filename"></stringProp>
+          <stringProp name="cacheKey">true</stringProp>
+          <stringProp name="script">def snap = vars.get(&apos;BPM_Playwright_Snapshots&apos;)
+log.info(&apos;PHASE1 event label=&apos; + prev.getSampleLabel() + &apos; ok=&apos; + prev.isSuccessful() + &apos; subs=&apos; + prev.getSubResults().length + &apos; snapLen=&apos; + (snap == null ? 0 : snap.length()))
+if (snap != null) {
+    def labels = (snap =~ /\&quot;label\&quot;:\&quot;([^\&quot;]*)\&quot;/).collect { it[1] }
+    def projects = (snap =~ /\&quot;project\&quot;:\&quot;([^\&quot;]*)\&quot;/).collect { it[1] }
+    def lcps = (snap =~ /\&quot;lcp\&quot;:([0-9.]+)/).collect { it[1] }
+    def resources = (snap =~ /\&quot;transferSize\&quot;/).count
+    log.info(&apos;PHASE1 entries=&apos; + labels.size() + &apos; labels=&apos; + labels + &apos; projects=&apos; + projects + &apos; lcp=&apos; + lcps + &apos; resourceEntries=&apos; + resources)
+}</stringProp>
+        </JSR223Listener>
+        <hashTree/>
+        <ResultCollector guiclass="SimpleDataWriter" testclass="ResultCollector" testname="JTL" enabled="false">
+          <boolProp name="ResultCollector.error_logging">false</boolProp>
+          <objProp>
+            <name>saveConfig</name>
+            <value class="SampleSaveConfiguration">
+              <time>true</time>
+              <latency>true</latency>
+              <timestamp>true</timestamp>
+              <success>true</success>
+              <label>true</label>
+              <code>true</code>
+              <message>true</message>
+              <threadName>true</threadName>
+              <dataType>true</dataType>
+              <encoding>false</encoding>
+              <assertions>true</assertions>
+              <subresults>true</subresults>
+              <responseData>false</responseData>
+              <samplerData>false</samplerData>
+              <xml>false</xml>
+              <fieldNames>true</fieldNames>
+              <responseHeaders>false</responseHeaders>
+              <requestHeaders>false</requestHeaders>
+              <responseDataOnError>false</responseDataOnError>
+              <saveAssertionResultsFailureMessage>true</saveAssertionResultsFailureMessage>
+              <assertionsResultsToSave>0</assertionsResultsToSave>
+              <bytes>true</bytes>
+              <threadCounts>true</threadCounts>
+              <idleTime>true</idleTime>
+              <connectTime>true</connectTime>
+            </value>
+          </objProp>
+          <stringProp name="filename">out.jtl</stringProp>
+        </ResultCollector>
+        <hashTree/>
+        <ResultCollector guiclass="ViewResultsFullVisualizer" testclass="ResultCollector" testname="View Results Tree">
+          <boolProp name="ResultCollector.error_logging">false</boolProp>
+          <objProp>
+            <name>saveConfig</name>
+            <value class="SampleSaveConfiguration">
+              <time>true</time>
+              <latency>true</latency>
+              <timestamp>true</timestamp>
+              <success>true</success>
+              <label>true</label>
+              <code>true</code>
+              <message>true</message>
+              <threadName>true</threadName>
+              <dataType>true</dataType>
+              <encoding>false</encoding>
+              <assertions>true</assertions>
+              <subresults>true</subresults>
+              <responseData>false</responseData>
+              <samplerData>false</samplerData>
+              <xml>false</xml>
+              <fieldNames>true</fieldNames>
+              <responseHeaders>false</responseHeaders>
+              <requestHeaders>false</requestHeaders>
+              <responseDataOnError>false</responseDataOnError>
+              <saveAssertionResultsFailureMessage>true</saveAssertionResultsFailureMessage>
+              <assertionsResultsToSave>0</assertionsResultsToSave>
+              <bytes>true</bytes>
+              <sentBytes>true</sentBytes>
+              <url>true</url>
+              <threadCounts>true</threadCounts>
+              <idleTime>true</idleTime>
+              <connectTime>true</connectTime>
+            </value>
+          </objProp>
+          <stringProp name="filename"></stringProp>
+        </ResultCollector>
+        <hashTree/>
+        <ResultCollector guiclass="StatVisualizer" testclass="ResultCollector" testname="Aggregate Report" enabled="true">
+          <boolProp name="ResultCollector.error_logging">false</boolProp>
+          <objProp>
+            <name>saveConfig</name>
+            <value class="SampleSaveConfiguration">
+              <time>true</time>
+              <latency>true</latency>
+              <timestamp>true</timestamp>
+              <success>true</success>
+              <label>true</label>
+              <code>true</code>
+              <message>true</message>
+              <threadName>true</threadName>
+              <dataType>true</dataType>
+              <encoding>false</encoding>
+              <assertions>true</assertions>
+              <subresults>true</subresults>
+              <responseData>false</responseData>
+              <samplerData>false</samplerData>
+              <xml>false</xml>
+              <fieldNames>true</fieldNames>
+              <responseHeaders>false</responseHeaders>
+              <requestHeaders>false</requestHeaders>
+              <responseDataOnError>false</responseDataOnError>
+              <saveAssertionResultsFailureMessage>true</saveAssertionResultsFailureMessage>
+              <assertionsResultsToSave>0</assertionsResultsToSave>
+              <bytes>true</bytes>
+              <sentBytes>true</sentBytes>
+              <url>true</url>
+              <threadCounts>true</threadCounts>
+              <idleTime>true</idleTime>
+              <connectTime>true</connectTime>
+            </value>
+          </objProp>
+          <stringProp name="filename"></stringProp>
+        </ResultCollector>
+        <hashTree/>
+      </hashTree>
+    </hashTree>
+  </hashTree>
+</jmeterTestPlan>

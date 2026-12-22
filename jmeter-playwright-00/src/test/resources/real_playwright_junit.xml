@@ -1,0 +1,25 @@
+<testsuites id="" name="" tests="2" failures="1" skipped="0" errors="0" time="0.374493">
+<testsuite name="example.spec.ts" timestamp="2026-12-09T17:26:40.029Z" hostname="" tests="2" failures="1" skipped="0" time="0.007" errors="0">
+<testcase name="smoke passes" classname="example.spec.ts" time="0.005">
+</testcase>
+<testcase name="smoke fails on purpose" classname="example.spec.ts" time="0.002">
+<failure message="example.spec.ts:3:5 smoke fails on purpose" type="FAILURE">
+<![CDATA[  example.spec.ts:3:5 › smoke fails on purpose ─────────────────────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 2
+    Received: 1
+
+      1 | import { test, expect } from '@playwright/test';
+      2 | test('smoke passes', async () => { expect(1 + 1).toBe(2); });
+    > 3 | test('smoke fails on purpose', async () => { expect(1).toBe(2); });
+        |                                                        ^
+      4 |
+
+        at /home/papa/.hermes/profiles/pal-palych/cache/scratch/pwtest/tests/example.spec.ts:3:56
+]]>
+</failure>
+</testcase>
+</testsuite>
+</testsuites>

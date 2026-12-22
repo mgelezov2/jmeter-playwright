@@ -1,0 +1,2 @@
+a6f91bbc2167d9d3fa56226680a7f3a9effd16639a0f2a9f7426ba380d6433b6  bpm-jmeter-plugin-1.0.2.jar
+7b355bc58026f3c4f5660eff8a94820bceb65f109484d8599ce15af50fb2bb24  jmeter-playwright-0.4.2.jar

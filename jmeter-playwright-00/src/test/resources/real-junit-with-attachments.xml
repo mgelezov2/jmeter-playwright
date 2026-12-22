@@ -1,0 +1,11 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="1.329483">
+<testsuite name="console.spec.ts" timestamp="2026-12-09T18:20:59.387Z" hostname="chromium" tests="1" failures="0" skipped="0" time="0.8" errors="0">
+<testcase name="captures console errors and page errors" classname="console.spec.ts" time="0.8">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/console-captures-console-errors-and-page-errors-chromium/attachments/bpm-metrics-e5984f741741d2f33d67aa2a846a35b82e7f4d0b.json]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

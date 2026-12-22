@@ -1,0 +1,28 @@
+Playwright performance metrics in BPM
+=====================================
+Copyright 2026 Michael Gelezov
+
+This product includes software developed as a derivative work of:
+
+  jmeter-playwright
+    https://github.com/tonybaloney/jmeter-playwright
+    Author: Anthony Shaw (@tonybaloney)
+    Licensed under the Apache License, Version 2.0
+
+  BPM-jmeter-plugin
+    https://github.com/sagaraggarwal86/BPM-jmeter-plugin
+    Author: @sagaraggarwal86
+    Licensed under the Apache License, Version 2.0
+
+Neither upstream repository names a copyright holder in its licence file or ships
+a NOTICE file; the attribution above reproduces the authorship stated by each
+project's own repository and README.
+
+Modifications and additions to both projects in this repository were created by
+Michael Gelezov working with the Hermes agent and the DeepSeek LLM (2026), and are
+released under the Apache License, Version 2.0 as well.
+
+This work is free for use: use it, modify it, redistribute it, commercially or
+otherwise, without fee or permission. The only condition is the Apache License 2.0
+itself - keep this notice and the licence text with any redistribution.
+It is provided "AS IS", without warranties or conditions of any kind.

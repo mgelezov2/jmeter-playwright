@@ -1,0 +1,38 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1796844434645,8453,Playwright test run,,,Playwright 1-1,,false,,0,0,1,1,null,0,0,0
+1796844434955,743,console.spec.ts,,,Playwright 1-1,,true,,0,0,1,1,null,0,0,0
+1796844434955,743,captures console errors and page errors,,,Playwright 1-1,,true,,0,0,0,0,null,0,0,0
+1796844434955,5446,fail.spec.ts,,,Playwright 1-1,,false,,0,0,1,1,null,0,0,0
+1796844434955,5446,fails on purpose after loading the page,,"
+  [chromium] › fail.spec.ts:3:5 › fails on purpose after loading the page ──────────────────────────
+
+    Error: Timed out 5000ms waiting for expect(locator).toHaveTitle(expected)
+
+    Locator: locator(':root')
+    Expected pattern: /ThisTitleDoesNotExist/
+    Received string:  ""Fast and reliable end-to-end testing for modern web apps | Playwright""
+    Call log:
+      - expect.toHaveTitle with timeout 5000ms
+      - waiting for locator(':root')
+        2 × locator resolved to <html lang=""en"" dir=""ltr"" data-theme=""light"" data-rh=""lang,dir,class"" data-has-hydrated=""false"" data-theme-choice=""system"" class=""plugin-pages plugin-id-default"">…</html>
+          - unexpected value ""Fast and reliable end-to-end testing for modern web apps | Playwright""
+        7 × locator resolved to <html lang=""en"" dir=""ltr"" data-theme=""light"" data-has-hydrated=""true"" data-theme-choice=""system"" class=""plugin-pages plugin-id-default"" data-rh=""lang,dir,class,data-has-hydrated"">…</html>
+          - unexpected value ""Fast and reliable end-to-end testing for modern web apps | Playwright""
+
+
+      3 | test('fails on purpose after loading the page', async ({ page }) => {
+      4 |   await page.goto('https://playwright.dev/');
+    > 5 |   await expect(page).toHaveTitle(/ThisTitleDoesNotExist/);
+        |                      ^
+      6 | });
+      7 |
+        at /home/papa/hermes_playwright_plugin_and_bpm_listener/testbed/playwright-project/tests/fail.spec.ts:5:22
+
+    attachment #1: bpm-metrics (application/json) ──────────────────────────────────────────────────
+    ../test-results/fail-fails-on-purpose-after-loading-the-page-chromium/attachments/bpm-metrics-d02e725aa2fcb38439daa72455701d17e9a1a757.json
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+",Playwright 1-1,,false,,0,0,0,0,null,0,0,0
+1796844434955,1459,metrics.spec.ts,,,Playwright 1-1,,true,,0,0,1,1,null,0,0,0
+1796844434955,568,has title,,,Playwright 1-1,,true,,0,0,0,0,null,0,0,0
+1796844434955,891,get started link,,,Playwright 1-1,,true,,0,0,0,0,null,0,0,0

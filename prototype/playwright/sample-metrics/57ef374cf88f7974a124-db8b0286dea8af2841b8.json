@@ -1,0 +1,300 @@
+{
+  "testId": "57ef374cf88f7974a124-db8b0286dea8af2841b8",
+  "title": "has title",
+  "titlePath": [
+    "metrics.spec.ts",
+    "has title"
+  ],
+  "project": "chromium",
+  "status": "passed",
+  "webVitals": {
+    "lcp": 204,
+    "cls": 0.00011364444096883138,
+    "fcp": 204,
+    "ttfb": 99.09999999403954
+  },
+  "runtime": {
+    "metrics": [
+      {
+        "name": "Timestamp",
+        "value": 37463.254438
+      },
+      {
+        "name": "AudioHandlers",
+        "value": 0
+      },
+      {
+        "name": "AudioWorkletProcessors",
+        "value": 0
+      },
+      {
+        "name": "Documents",
+        "value": 11
+      },
+      {
+        "name": "Frames",
+        "value": 5
+      },
+      {
+        "name": "JSEventListeners",
+        "value": 359
+      },
+      {
+        "name": "LayoutObjects",
+        "value": 411
+      },
+      {
+        "name": "MediaKeySessions",
+        "value": 0
+      },
+      {
+        "name": "MediaKeys",
+        "value": 0
+      },
+      {
+        "name": "Nodes",
+        "value": 632
+      },
+      {
+        "name": "Resources",
+        "value": 37
+      },
+      {
+        "name": "ContextLifecycleStateObservers",
+        "value": 15
+      },
+      {
+        "name": "V8PerContextDatas",
+        "value": 4
+      },
+      {
+        "name": "WorkerGlobalScopes",
+        "value": 1
+      },
+      {
+        "name": "UACSSResources",
+        "value": 0
+      },
+      {
+        "name": "RTCPeerConnections",
+        "value": 0
+      },
+      {
+        "name": "ResourceFetchers",
+        "value": 13
+      },
+      {
+        "name": "AdSubframes",
+        "value": 0
+      },
+      {
+        "name": "DetachedScriptStates",
+        "value": 2
+      },
+      {
+        "name": "ArrayBufferContents",
+        "value": 0
+      },
+      {
+        "name": "LayoutCount",
+        "value": 0
+      },
+      {
+        "name": "RecalcStyleCount",
+        "value": 0
+      },
+      {
+        "name": "LayoutDuration",
+        "value": 0
+      },
+      {
+        "name": "RecalcStyleDuration",
+        "value": 0
+      },
+      {
+        "name": "DevToolsCommandDuration",
+        "value": 0.000007
+      },
+      {
+        "name": "ScriptDuration",
+        "value": 0
+      },
+      {
+        "name": "V8CompileDuration",
+        "value": 0
+      },
+      {
+        "name": "TaskDuration",
+        "value": 0.00001
+      },
+      {
+        "name": "TaskOtherDuration",
+        "value": 0.000003
+      },
+      {
+        "name": "ThreadTime",
+        "value": 0.000035
+      },
+      {
+        "name": "ProcessTime",
+        "value": 0.2
+      },
+      {
+        "name": "JSHeapUsedSize",
+        "value": 5767404
+      },
+      {
+        "name": "JSHeapTotalSize",
+        "value": 11042816
+      },
+      {
+        "name": "FirstMeaningfulPaint",
+        "value": 0
+      },
+      {
+        "name": "DomContentLoaded",
+        "value": 37463.15937
+      },
+      {
+        "name": "NavigationStart",
+        "value": 37462.783111
+      }
+    ]
+  },
+  "resources": [
+    {
+      "url": "https://playwright.dev/js/redirection.js",
+      "duration": 35,
+      "transferSize": 2029,
+      "ttfb": 138,
+      "status": 200
+    },
+    {
+      "url": "https://playwright.dev/assets/css/styles.3714015c.css",
+      "duration": 49,
+      "transferSize": 35102,
+      "ttfb": 140,
+      "status": 200
+    },
+    {
+      "url": "https://playwright.dev/img/playwright-logo.svg",
+      "duration": 35,
+      "transferSize": 2417,
+      "ttfb": 139,
+      "status": 200
+    },
+    {
+      "url": "https://playwright.dev/assets/js/runtime~main.5cca9b93.js",
+      "duration": 116,
+      "transferSize": 11544,
+      "ttfb": 214,
+      "status": 200
+    },
+    {
+      "url": "https://playwright.dev/img/logos/Browsers.png",
+      "duration": 213,
+      "transferSize": 474428,
+      "ttfb": 163,
+      "status": 200
+    },
+    {
+      "url": "https://playwright.dev/assets/js/main.4f2f796b.js",
+      "duration": 230,
+      "transferSize": 161563,
+      "ttfb": 214,
+      "status": 200
+    },
+    {
+      "url": "https://playwright.dev/img/logos/Bing.png",
+      "duration": 162,
+      "transferSize": 25457,
+      "ttfb": 213,
+      "status": 200
+    },
+    {
+      "url": "https://playwright.dev/img/logos/VSCode.png",
+      "duration": 180,
+      "transferSize": 69798,
+      "ttfb": 213,
+      "status": 200
+    },
+    {
+      "url": "https://playwright.dev/img/logos/Outlook.png",
+      "duration": 215,
+      "transferSize": 71964,
+      "ttfb": 213,
+      "status": 200
+    },
+    {
+      "url": "https://playwright.dev/img/logos/ING.png",
+      "duration": 126,
+      "transferSize": 14743,
+      "ttfb": 213,
+      "status": 200
+    },
+    {
+      "url": "https://playwright.dev/img/logos/DHotstar.jpg",
+      "duration": 231,
+      "transferSize": 72157,
+      "ttfb": 213,
+      "status": 200
+    },
+    {
+      "url": "https://playwright.dev/img/logos/MUI.png",
+      "duration": 237,
+      "transferSize": 74707,
+      "ttfb": 214,
+      "status": 200
+    },
+    {
+      "url": "https://playwright.dev/img/logos/Adobe2.png",
+      "duration": 245,
+      "transferSize": 17186,
+      "ttfb": 214,
+      "status": 200
+    },
+    {
+      "url": "https://playwright.dev/img/logos/ReactNavigation.png",
+      "duration": 245,
+      "transferSize": 20448,
+      "ttfb": 213,
+      "status": 200
+    },
+    {
+      "url": "https://playwright.dev/img/logos/accessibilityinsights.png",
+      "duration": 252,
+      "transferSize": 62061,
+      "ttfb": 213,
+      "status": 200
+    },
+    {
+      "url": "https://playwright.dev/assets/js/1df93b7f.88f819e5.js",
+      "duration": 27,
+      "transferSize": 3708,
+      "ttfb": 401,
+      "status": 200
+    },
+    {
+      "url": "https://playwright.dev/assets/js/a7456010.97ed42dc.js",
+      "duration": 33,
+      "transferSize": 494,
+      "ttfb": 409,
+      "status": 200
+    },
+    {
+      "url": "https://playwright.dev/assets/js/1df93b7f.88f819e5.js",
+      "duration": 1,
+      "transferSize": 0,
+      "ttfb": 452,
+      "status": 200
+    },
+    {
+      "url": "https://playwright.dev/assets/js/a7456010.97ed42dc.js",
+      "duration": 1,
+      "transferSize": 0,
+      "ttfb": 452,
+      "status": 200
+    }
+  ],
+  "console": []
+}

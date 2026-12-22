@@ -1,0 +1,28 @@
+# Build output
+build/
+target/
+out/
+.gradle/
+.kotlin/
+*.class
+*.jar.bak
+
+# Node / Playwright run output
+node_modules/
+test-results/
+playwright-report/
+blob-report/
+
+# Generated in a Playwright project by the sampler at run time
+bpm.fixture.ts
+
+# JMeter run artifacts (top level only — evidence/ keeps its logs and JTLs)
+/bpm-results.jsonl
+/jmeter.log
+/*.jtl
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+*.swp
